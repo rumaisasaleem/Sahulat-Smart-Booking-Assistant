@@ -1,0 +1,11 @@
+
+__pycache__/
+*.pyc
+new_customers.csv
+new_bookings.csv
+customer_booking_report.csv
+.env
+.streamlit/secrets.toml
+.venv/
+venv/
+
